@@ -443,7 +443,7 @@ output: flynt-{{ .variant }}-color-theme.json
         "terminal.ansiGreen": "{{ .moss }}",
         "terminal.ansiMagenta": "{{ .plum }}",
         "terminal.ansiRed": "{{ .ember }}",
-        "terminal.ansiWhite": "{{ .tx3 }}",
+        "terminal.ansiWhite": "{{ .tx2 }}",
         "terminal.ansiYellow": "{{ .amber }}",
         "terminal.foreground": "{{ .tx }}",
         "terminal.selectionBackground": "{{ .bg4 }}4d",
@@ -538,7 +538,7 @@ output: flynt-{{ .variant }}-color-theme.json
         },
         {
             "scope": "constant.language",
-            "settings": { "foreground": "{{ .teal }}" }
+            "settings": { "foreground": "{{ .tx2 }}" }
         },
         {
             "scope": ["constant.other", "constant.other.color"],
@@ -561,8 +561,12 @@ output: flynt-{{ .variant }}-color-theme.json
             "settings": { "foreground": "{{ .amber }}" }
         },
         {
-            "scope": ["entity.name.type", "entity.name.type.class", "entity.name.type.struct", "entity.name.type.enum"],
+            "scope": ["entity.name.type"],
             "settings": { "foreground": "{{ .fern }}" }
+        },
+        {
+            "scope": ["entity.name.type.class", "entity.name.type.struct", "entity.name.type.enum"],
+            "settings": { "foreground": "{{ .moss }}" }
         },
         {
             "scope": "entity.name.tag",

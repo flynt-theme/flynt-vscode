@@ -2,6 +2,8 @@
 
 Warm tones. Zero visual noise. A color theme for [Visual Studio Code](https://code.visualstudio.com).
 
+![Flynt light and dark](assets/screenshot.png)
+
 ## Activate
 
 1. Open the command palette (`Cmd+Shift+P`)

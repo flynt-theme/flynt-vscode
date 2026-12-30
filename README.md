@@ -1,8 +1,13 @@
 # Flynt for VS Code
 
-Warm tones. Zero visual noise. A color theme for [Visual Studio Code](https://code.visualstudio.com).
+Warm tones. Zero visual noise. A color theme for [Visual Studio Code](https://code.visualstudio.com) and Open VSX-compatible editors (Cursor, Windsurf, VSCodium, Antigravity).
 
 ![Flynt light and dark](assets/screenshot.png)
+
+## Install
+
+- **VS Code:** [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=flynt-theme.flynt)
+- **Cursor, Windsurf, VSCodium, Antigravity:** [Open VSX Registry](https://open-vsx.org/extension/flynt-theme/flynt)
 
 ## Activate
 

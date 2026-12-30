@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2
+
+- Update extension icon to new Flynt logo
+
 ## 2.0.1
 
 - Update extension icon to Split Flint logo
